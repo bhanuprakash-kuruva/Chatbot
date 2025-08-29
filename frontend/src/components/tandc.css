@@ -1,0 +1,29 @@
+.cont {
+    background-image: url('./chat.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 20px;
+    color: aliceblue;
+    height: 100vh;
+    position: relative;
+}
+
+.butCont{
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+}
+
+.bu {
+    color: #000;
+    background-color: rgb(135, 237, 255);
+    height: 30px;
+    border-radius: 5px;
+   
+}
+
+.bu:hover {
+    opacity: 0.7;
+    height: 35px;
+    font-size: 20px;
+}

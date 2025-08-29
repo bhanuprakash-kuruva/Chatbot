@@ -1,0 +1,21 @@
+.wholeBody{
+    /* background-color: rgb(112, 107, 116); */
+    
+    background-color: aliceblue;
+    height: 100vh;
+    color: black;
+    display: flex;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+.fullWrap{
+    height: 80vh;
+    width: 800px;
+    /* border: 1px solid rgb(249, 255, 199); */
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    
+}

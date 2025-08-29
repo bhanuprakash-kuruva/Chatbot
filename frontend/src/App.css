@@ -1,0 +1,214 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', 'sans-serif';
+}
+html {
+  font-size: 62.5%;
+}
+body {
+  background: rgb(3, 0, 31);
+  color: white;
+}
+.App {
+  min-height: 100vh;
+  display: flex;
+}
+.sidebar {
+  position: fixed; 
+  top: 0;          
+  left: 0;         
+  height: 100vh;  
+  width: 25%;      
+  border-right: 1px solid rgb(116, 116, 116);
+}
+.main {
+  margin-left: 25%; 
+  flex: 1;          
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: calc(100vh - 14rem); 
+}
+.logo {
+  margin-right: 1rem;
+}
+.brand {
+  font-size: 2rem;
+}
+.upper {
+  padding: 2.5rem;
+  border-bottom: 1px solid rgb(110, 110, 110);
+  height: 75%;
+}
+.top {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-bottom: 5px;
+}
+.squ{
+  position: absolute;
+  bottom: 10px;
+  right: 8px;
+  cursor: pointer;
+}
+.addBtn {
+  height: 2rem;
+  padding-right: 1rem;
+}
+.btn {
+  background: #5A4BFF;
+  border: none;
+  color: white;
+  padding: 1.5rem;
+  font-size: 1.5rem;
+  width: 25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  margin-bottom: 3rem;
+  border-radius: 2px;
+}
+.query {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: transparent;
+  color: rgba(222, 222, 222, 1);
+  padding: 1.5rem;
+  width: 25rem;
+  margin: 1rem auto;
+  border-radius: 2px;
+  border: 1px solid rgba(98, 98, 98, 1);
+}
+
+.list {
+  margin: 0.75rem;
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+  cursor: pointer;
+}
+.listImg {
+  margin: 1rem;
+  padding-right: 1rem;
+}
+.chats {
+  overflow-y: scroll; /* Enable vertical scrolling */
+  scroll-behavior: smooth; /* Smooth scroll */
+  width: 100%;
+  max-width: 70rem;
+  height: calc(100% - 17rem); /* Adjusted height calculation */
+}
+.chats::-webkit-scrollbar {
+  display: none; /* Hide the scrollbar */
+}
+.chat {
+  position: relative;
+  margin: 1rem;
+  padding: 2rem 3rem;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: flex-start;
+  text-align: justify;
+}
+.copyUser,.copyBot{
+  position: absolute;
+  top:5px;
+  right: 10px;
+  size: 10;
+  cursor: pointer;
+}
+.saveUser,.saveBot{
+  position: absolute;
+  top:5px;
+  right: 30px;
+  size: 10;
+  cursor: pointer;
+}
+.bot {
+  background: rgba(28, 30, 58, 1);
+  width: fit-content;
+  border-radius: 0.5rem;
+}
+.user{
+  background: rgba(28, 30, 58, 1);
+  width: fit-content;
+  border-radius: 0.5rem;
+}
+.chatImg {
+  object-fit: cover;
+  width: 3.5rem;
+  border-radius: 0.5rem;
+  margin-right: 2rem;
+}
+.footer {
+  margin-top: auto;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.inp {
+  position: relative;
+  padding: 0.5rem;
+  background: rgba(28, 30, 58, 1);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  border-radius: 0.5rem;
+  width: 68rem;
+}
+.inp > input {
+  width: calc(100% - 3rem); 
+  outline: none;
+  padding: 1.25rem;
+  color: white;
+}
+.inp > input,
+.send {
+  background: transparent;
+  border: none;
+}
+.footer > p {
+  margin: 2rem 0;
+}
+.send {
+  position: absolute;
+  bottom: 14px;
+  right: 8px;
+}
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  height: 100%; /* Ensure the sidebar takes full height */
+}
+
+.upper {
+  flex: 1; /* Allow this section to grow */
+  overflow-y: auto; /* Enable vertical scrolling */
+}
+
+.scroll {
+  max-height: 400px; /* Set a max height for the scrollable area */
+  overflow-y: auto; /* Enable scrolling if content overflows */
+  padding: 10px; /* Optional: add padding for aesthetics */
+}
+
+.bottom {
+  margin-bottom: 10px; /* Add some space between messages */
+}
+
+.cirlce {
+  cursor: pointer; /* Change cursor to pointer for clickable icon */
+}
+
+
